@@ -14,9 +14,25 @@ Evolution of Social Networks
 
 Security
 
+* {Viswanath10} Bimal Viswanath, Ansley Post, Krishna P. Gummadi, Alan Mislove. An Analysis of Social Network-Based Sybil Defenses. In Proc. of ACM SIGCOMM, 2010. `community detection`
+* {Gao10} Hongyu Gao, Jun Hu, Christo Wilson, Zhichun Li, Yan Chen and Ben Y. Zhao. Detecting and Characterizing Social Spam Campaigns. In Proc. of ACM IMC, 2010.
+* {Makridakis10} Andreas Makridakis, Elias Athanasopoulos, Spiros Antonatos, Demetres Antoniades, Sotiris Ioannidis, and Evangelos P. Markatos. Understanding the behavior of malicious applications in social networks. IEEE Network, 2010, 24(5):14-19.
+* {Sirivianos11} Michael Sirivianos, Kyungbaek Kim, and Xiaowei Yang. Introducing Social Trust to Collaborative Spam Mitigation. In Proc. of IEEE INFOCOM, 2011.
+* {Yang11} Zhi Yang, Christo Wilson, et al. Uncovering Social Network Sybils in the Wild. Proc. of ACM IMC, 2011. `SVM, ground truth from renren, Sybils are not connected`
+* {Cao12} Qiang Cao, Michael Sirivianos, Xiaowei Yang, and Tiago Pregueiro. Aiding the Detection of Fake Accounts in Large Scale Social Online Services. Proc. of USENIX/ACM NSDI, 2012. `Social graph-based sybil detection, deployment in Tuenti`
+* {Ghosh12} Saptarshi Ghosh, Bimal Viswanath, et al. Understanding and combating link farming in the twitter social network. Proc. of WWW, 2012. `link farming / social capitalists`
+* {Gao12} Hongyu Gao, Yan Chen, Kathy Lee, Diana Palsetia and Alok Choudhary, Towards Online Spam Filtering in Social Networks, in the Proc. of 19th Network & Distributed System Security Symposium (NDSS), 2012. `message clusters`
+* {Mondal12} M. Mondal, B. Viswanath, et al. Defending Against Large-scale Crawls in Online Social Networks. Proc. of ACM CoNEXT, 2012. `social link-based crawling defense`
 * {Wang13} G. Wang, T. Konolige, et al. You are How You Click: Clickstream Analysis for Sybil Detection, Usenix Security 2013. `Clickstream-based sybil detection`
+* {Viswanath14} Bimal Viswanath, M. Ahmad Bashir, et al. Towards Detecting Anomalous User Behavior in Online Social Networks. USENIX Security, 2014. `unsupervised anomaly detection techniques over user behavior, PCA`
 
 Privacy
 
-* {Minkus15} T. Minkus, K. Liu, and K.W. Ross, "Children Seen But Not Heard: When Parents Compromise Children's Online Privacy. Proc. of WWW, 2015. privacy leaking for children; Face++ based age estimation; survey hosted on the Qualtrics platform
+* {Baden09} Randolph Baden, Adam Bender, Daniel Starin, Neil Spring, Bobby Bhattacharjee. Persona: An Online Social Network with User-Defined Privacy. In Proc. of ACM SIGCOMM, 2009.
+* {Puttaswamy09} Krishna P. N. Puttaswamy, Alessandra Sala, and Ben Y. Zhao. StarClique: Guaranteeing User Privacy in Social Networks Against Intersection Attacks. In Proc. of ACM Conference on emerging Networking EXperiments and Technologies (CoNEXT), 2009.
+* {Liu11} Dongtao Liu, Amre Shakimov, Ramón Cáceres, Alexander Varshavsky, and Landon P. Cox. Confidant: Protecting OSN Data without Locking it Up. Proc. of The ACM/IFIP/USENIX 12th International Middleware Conference (Middleware'11), Lisboa, Portugal, December 2011.
+* {Bilogrevic13} Igor Bilogrevic, Kévin Huguenin, Berker Agir, Murtuza Jadliwala, Jean-Pierre Hubaux. Adaptive information-sharing for privacy-aware mobile social networks. Proc. of ACM UbiComp, 2013.
+* {Peddinti14} S.T. Peddinti, K.W. Ross, J. Cappos, On the Internet, nobody knows you’re a dog": A Twitter Case Study of Anonymity in Social Networks. Proc. of ACM COSN, 2014. `the prevalence and behavior of Anonymous and Identifiable users | AMT | Anonymous users are generally less inhibited to be active participants`
+* {Minkus14} T. Minkus and K.W. Ross, I Know What You're Buying: Privacy Breaches on eBay, Privacy Enhancing Technologies (PETS), 2014. `recover purchase histories`
+* {Minkus15} T. Minkus, K. Liu, and K.W. Ross, "Children Seen But Not Heard: When Parents  Compromise Children's Online Privacy. Proc. of WWW, 2015. `privacy leaking for children; Face++ based age estimation; survey hosted on the Qualtrics platform`
 
